@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 <img src="./assets/classic/metrics.classic.svg" width="99%" align="top"/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-495%20hrs%2030%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-497%20hrs%2030%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-94%20hrs%2054%20mins-blue?style=flat)
 
@@ -51,16 +51,17 @@ Sunday                   165 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-C                        6 hrs 48 mins       ████████████████████████░   97.41 % 
-C++                      7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.73 % 
-Objective-C              3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
-CMake                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.12 % 
+C                        9 hrs 4 mins        █████████████████████████   99.45 % 
+Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
+Objective-C              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+Singularity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+CMake                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 🔥 Editors: 
-VS Code                  6 hrs 59 mins       █████████████████████████   100.00 % 
+VS Code                  9 hrs 7 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      6 hrs 59 mins       █████████████████████████   100.00 % 
+Mac                      9 hrs 7 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -70,7 +71,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 29/11/2026 18:43:42 UTC
+ Last Updated on 30/11/2026 23:25:53 UTC
 <!--END_SECTION:waka-->
 
 <!-- metrics: Most used languages -->
