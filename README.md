@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 <img src="./assets/classic/metrics.classic.svg" width="99%" align="top"/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-497%20hrs%2030%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-499%20hrs%2043%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-94%20hrs%2054%20mins-blue?style=flat)
 
@@ -51,27 +51,45 @@ Sunday                   165 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-C                        9 hrs 4 mins        █████████████████████████   99.45 % 
-Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
-Objective-C              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
+C                        9 hrs 40 mins       ████████████████████████░   97.33 % 
+C++                      13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
+Markdown                 1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.30 % 
+Objective-C              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 Singularity              0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
-CMake                    0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 🔥 Editors: 
-VS Code                  9 hrs 7 mins        █████████████████████████   100.00 % 
+VS Code                  9 hrs 35 mins       ████████████████████████░   96.46 % 
+OpenCode                 14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.43 % 
+Opencode Cli             6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.11 % 
 
 💻 Operating System: 
-Mac                      9 hrs 7 mins        █████████████████████████   100.00 % 
+Mac                      9 hrs 56 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 30 mins (5.09%)
+
+✍️ 0 lines written by AI, 402 lines written by hand (0.0% AI-written)
+
+🔤 63,025 Input Tokens, 53,227 Output Tokens
+
+💵 $7.12 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 5 AI Prompts
+
+DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 120 characters per prompt
+🔁 Iterative Prompter — average 2 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 30/11/2026 23:25:53 UTC
+ Last Updated on 02/12/2026 08:01:21 UTC
 <!--END_SECTION:waka-->
 
 <!-- metrics: Most used languages -->
