@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 <img src="./assets/classic/metrics.classic.svg" width="99%" align="top"/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-511%20hrs%206%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-513%20hrs%2040%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-98%20hrs%203%20mins-blue?style=flat)
 
@@ -51,27 +51,28 @@ Sunday                   165 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-C                        15 hrs 37 mins      ██████████████████████░░░   88.05 % 
-C++                      1 hr 48 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.18 % 
-CMake                    10 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.98 % 
-Singularity              3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
+C                        15 hrs 53 mins      ██████████████████████░░░   87.28 % 
+C++                      1 hr 58 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.84 % 
+CMake                    11 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.02 % 
+Singularity              3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.31 % 
 Objective-C              3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.29 % 
 
 🔥 Editors: 
-VS Code                  15 hrs 51 mins      ██████████████████████░░░   89.36 % 
-OpenCode                 1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.84 % 
-Opencode Cli             19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.80 % 
+VS Code                  16 hrs 19 mins      ██████████████████████░░░   89.63 % 
+OpenCode                 1 hr 34 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.62 % 
+Opencode Cli             19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.76 % 
 
 💻 Operating System: 
-Mac                      17 hrs 44 mins      █████████████████████████   100.00 % 
+Mac                      17 hrs 52 mins      █████████████████████████   98.19 % 
+Windows                  19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.81 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 8 mins (17.69%)
+⏱ AI Coding Time: 3 hrs 8 mins (17.24%)
 
-✍️ 0 lines written by AI, 1,184 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 1,509 lines written by hand (0.0% AI-written)
 
 🔤 4,559,464 Input Tokens, 1,186,567 Output Tokens
 
@@ -89,7 +90,7 @@ DeepSeek                 0 lines             ░░░░░░░░░░░�
 ```
 
 
- Last Updated on 05/12/2026 18:48:55 UTC
+ Last Updated on 06/12/2026 18:45:59 UTC
 <!--END_SECTION:waka-->
 
 <!-- metrics: Most used languages -->
