@@ -18,9 +18,9 @@ Here are some ideas to get you started:
 <img src="./assets/classic/metrics.classic.svg" width="99%" align="top"/>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-530%20hrs%2026%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-535%20hrs%2056%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-101%20hrs%2013%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-102%20hrs%2032%20mins-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-18.72%20million%20lines%20of%20code-blue?style=flat)
 
@@ -51,47 +51,47 @@ Sunday                   165 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-C                        14 hrs 54 mins      ███████████████░░░░░░░░░░   59.75 % 
-C++                      6 hrs 6 mins        ██████░░░░░░░░░░░░░░░░░░░   24.49 % 
-Objective-C              2 hrs 3 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.28 % 
-JSON                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.24 % 
-CMake                    28 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.88 % 
+C                        13 hrs 26 mins      █████████████░░░░░░░░░░░░   52.46 % 
+C++                      7 hrs 48 mins       ████████░░░░░░░░░░░░░░░░░   30.47 % 
+Objective-C              2 hrs 11 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.55 % 
+CMake                    40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.60 % 
+JSON                     33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
 
 🔥 Editors: 
-VS Code                  22 hrs 20 mins      ██████████████████████░░░   89.55 % 
-OpenCode                 2 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.18 % 
-Opencode Cli             34 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+VS Code                  22 hrs 57 mins      ██████████████████████░░░   89.61 % 
+OpenCode                 2 hrs 2 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.99 % 
+Opencode Cli             36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
 
 💻 Operating System: 
-Mac                      23 hrs 42 mins      ████████████████████████░   95.08 % 
-Windows                  1 hr 10 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.74 % 
-Linux                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
+Mac                      24 hrs 43 mins      ████████████████████████░   96.50 % 
+Windows                  51 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.32 % 
+Linux                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.17 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 29 mins (18.02%)
+⏱ AI Coding Time: 4 hrs 34 mins (17.87%)
 
-✍️ 0 lines written by AI, 2,477 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 2,666 lines written by hand (0.0% AI-written)
 
-🔤 1,511,783 Input Tokens, 2,521,445 Output Tokens
+🔤 1,534,523 Input Tokens, 2,528,913 Output Tokens
 
-💵 $160.61 Estimated AI Cost This Week
+💵 $161.27 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 24 AI Prompts
+🧠 9 AI Sessions, 26 AI Prompts
 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 374 characters per prompt
+📝 Concise Prompter — average 350 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 12/12/2026 03:21:41 UTC
+ Last Updated on 13/12/2026 02:02:25 UTC
 <!--END_SECTION:waka-->
 
 <!-- metrics: Most used languages -->
