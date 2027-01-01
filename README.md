@@ -51,48 +51,48 @@ Sunday                   187 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Shanghai
 
 💬 Programming Languages: 
-C++                      13 hrs 13 mins      █████████████████░░░░░░░░   67.64 % 
-C                        4 hrs 26 mins       ██████░░░░░░░░░░░░░░░░░░░   22.68 % 
-CMake                    42 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.62 % 
-XML                      19 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.69 % 
-YAML                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.19 % 
+C++                      11 hrs 5 mins       █████████████████░░░░░░░░   67.96 % 
+C                        3 hrs 33 mins       █████░░░░░░░░░░░░░░░░░░░░   21.78 % 
+CMake                    40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.17 % 
+XML                      19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.03 % 
+YAML                     13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.38 % 
 
 🔥 Editors: 
-VS Code                  13 hrs 22 mins      █████████████████░░░░░░░░   68.37 % 
-OpenCode                 3 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.51 % 
-Claude Code              2 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.40 % 
-Opencode Cli             55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.73 % 
+VS Code                  11 hrs 5 mins       █████████████████░░░░░░░░   67.91 % 
+OpenCode                 2 hrs 21 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.43 % 
+Claude Code              2 hrs 2 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.46 % 
+Opencode Cli             50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.19 % 
 
 💻 Operating System: 
-Mac                      19 hrs 11 mins      █████████████████████████   98.09 % 
-Linux                    22 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.91 % 
+Mac                      15 hrs 56 mins      ████████████████████████░   97.71 % 
+Linux                    22 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.29 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 7 hrs 49 mins (39.99%)
+⏱ AI Coding Time: 6 hrs 48 mins (41.69%)
 
-✍️ 5,611 lines written by AI, 1,417 lines written by hand (79.84% AI-written)
+✍️ 5,611 lines written by AI, 1,178 lines written by hand (82.65% AI-written)
 
-🔤 3,154,521 Input Tokens, 2,138,304 Output Tokens
+🔤 2,755,049 Input Tokens, 1,740,049 Output Tokens
 
-💵 $280.03 Estimated AI Cost This Week
+💵 $180.35 Estimated AI Cost This Week
 
-🧠 14 AI Sessions, 75 AI Prompts
+🧠 13 AI Sessions, 69 AI Prompts
 
 Opus                     5,853 lines         █████████████████████████   100.00 % 
 DeepSeek                 0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 79.84% of written lines came from AI
-📚 Verbose Prompter — average 2,836 characters per prompt
+🤖 AI-Driven — 82.65% of written lines came from AI
+📚 Verbose Prompter — average 3,074 characters per prompt
 🔁 Iterative Prompter — average 5 prompts per session
-🚀 High AI Trust — 25.93% of changed lines were hand-edited
+🚀 High AI Trust — 20.55% of changed lines were hand-edited
 ```
 
 
- Last Updated on 31/12/2026 17:55:28 UTC
+ Last Updated on 01/01/2027 18:13:07 UTC
 <!--END_SECTION:waka-->
 
 <!-- metrics: Most used languages -->
